@@ -1,0 +1,7 @@
+# Compiled binaries
+main
+*.out
+*.exe
+
+# macOS metadata
+.DS_Store
